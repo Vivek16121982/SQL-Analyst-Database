@@ -1,34 +1,57 @@
-SQL Analyst Database Project
-📌 Project Overview
-This project demonstrates the creation and management of a relational database using MySQL. The database contains multiple tables representing various business entities such as employees, customers, departments, products, projects, orders, and accounts.
+# SQL Analyst Database Project
 
-🗄️ Database Information
-Database Name: analyst_db
+## 📌 Project Overview
 
-Technologies Used
-MySQL 8.0
-SQL
-MySQL Workbench
-📋 Tables Included
-accounts
-customers
-departments
-employee_log
-employees
-orders
-products
-projects
-salary_log
-students
-🚀 Skills Demonstrated
-Database Creation
-Relational Database Design
-Data Management
-Data Retrieval
-SQL Query Execution
-Database Export & Backup
-Database Administration
-📁 Project Structure
+This project showcases the design and implementation of a relational database using MySQL. The database simulates a real-world business environment and manages employees, departments, customers, products, projects, orders, accounts, and logs.
+
+The project demonstrates database design, SQL query execution, data management, and business analysis skills commonly required in Data Analyst and SQL Analyst roles.
+
+---
+
+## 🛠 Technologies Used
+
+- MySQL 8.0
+- SQL
+- MySQL Workbench
+
+---
+
+## 🗄 Database Information
+
+Database Name: `analyst_db`
+
+### Tables Included
+
+- accounts
+- customers
+- departments
+- employees
+- employee_log
+- orders
+- products
+- projects
+- salary_log
+- students
+
+---
+
+## 🚀 SQL Skills Demonstrated
+
+- Database Creation
+- Table Design
+- Data Insertion
+- Data Retrieval
+- Aggregate Functions
+- GROUP BY
+- ORDER BY
+- Business Analysis Queries
+- Database Export & Backup
+
+---
+
+## 📁 Project Structure
+
+```text
 SQL-Analyst-Database/
 │
 ├── sql_files/
@@ -36,55 +59,74 @@ SQL-Analyst-Database/
 │   ├── analyst_db_customers.sql
 │   ├── analyst_db_departments.sql
 │   ├── analyst_db_employees.sql
-│   └── ...
+│   ├── analyst_db_orders.sql
+│   ├── advanced_queries.sql
+│   └── business_analysis_queries.sql
 │
 ├── screenshots/
-│   ├── show_databases.png
-│   ├── show_tables.png
-│   ├── employees_schema.png
-│   ├── customer_schema.png
-│   ├── products_data.png
-│   └── orders_data.png
 │
 └── README.md
-💻 Sample Queries
-SHOW DATABASES;
+```
 
-USE analyst_db;
+---
 
-SHOW TABLES;
+## 📸 Project Screenshots
 
-SELECT * FROM employees;
+### Database List
 
-SELECT * FROM customers;
+![Database List](screenshots/show_databases.png)
 
-SELECT * FROM orders;
-📸 Screenshots
-Database List
-Database List
+### Tables
 
-Tables in analyst_db
-Tables
+![Tables](screenshots/show_tables.png)
 
-Employee Table Structure
-Employee Schema
+### Employee Schema
 
-Customer Table Structure
-Customer Schema
+![Employee Schema](screenshots/employees_schema.png)
 
-Product Data
-Product Data
+### Employee Data
 
-Orders Data
-Orders Data
+![Employee Data](screenshots/employees_data.png)
 
-🎯 Learning Outcomes
-Through this project I gained hands-on experience in:
+### Customer Schema
 
-Designing relational databases
-Creating SQL tables
-Writing queries for data retrieval
-Managing business-related data
-Working with MySQL Workbench
-Exporting and importing databasesummary
-This SQL Analyst Database Project showcases database design, table creation, data management, and SQL query execution using MySQL. It demonstrates practical database development skills and serves as a strong foundation for data analysis and database administration projects.
+![Customer Schema](screenshots/customers_schema.png)
+
+### Product Data
+
+![Product Data](screenshots/products_data.png)
+
+### Orders Data
+
+![Orders Data](screenshots/orders_data.png)
+
+---
+
+## 📊 Business Analysis Examples
+
+- Product Demand Analysis
+- Customer Purchase Analysis
+- Department Employee Statistics
+- Salary Analysis
+- Order Analysis
+
+---
+
+## 🎯 Learning Outcomes
+
+- Relational Database Design
+- SQL Query Writing
+- Business Data Modeling
+- Data Retrieval Techniques
+- Database Administration
+- MySQL Workbench Usage
+
+---
+
+## 👨‍💻 Author
+
+**Vivek Kumar**
+
+Aspiring Data Analyst
+
+GitHub: https://github.com/Vivek16121982
