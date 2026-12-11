@@ -67,7 +67,9 @@ SQL-Analyst-Database/
 │
 └── README.md
 ```
+## 🗺️ Database Schema (ER Diagram)
 
+![ER Diagram](screenshots/er_diagram.png)
 ---
 -## 📸 Project Screenshots
 
