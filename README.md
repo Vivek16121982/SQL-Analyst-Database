@@ -35,18 +35,57 @@ Database Name: `analyst_db`
 
 ---
 
-## 🚀 SQL Skills Demonstrated
+## ## 🚀 SQL Skills Demonstrated
 
 - Database Creation
+- Relational Database Design
 - Table Design
 - Data Insertion
 - Data Retrieval
 - Aggregate Functions
 - GROUP BY
+- HAVING
 - ORDER BY
+- INNER JOIN
+- LEFT JOIN
+- Subqueries
+- Views
+- Stored Procedures
+- Triggers
 - Business Analysis Queries
 - Database Export & Backup
 
+---
+
+## 📚 SQL Concepts Covered
+
+✅ SELECT
+
+✅ WHERE
+
+✅ GROUP BY
+
+✅ HAVING
+
+✅ ORDER BY
+
+✅ INNER JOIN
+
+✅ LEFT JOIN
+
+✅ Aggregate Functions
+
+✅ Subqueries
+
+✅ CASE Statements
+
+✅ Views
+
+✅ Stored Procedures
+
+✅ Triggers
+
+✅ Database Design
 ---
 
 ## 📁 Project Structure
@@ -108,7 +147,16 @@ SQL-Analyst-Database/
 - Department Employee Statistics
 - Salary Analysis
 - Order Analysis
+## 💼 Business Questions Answered
 
+- Which product is sold the most?
+- Which customer places the highest number of orders?
+- What is the average employee salary?
+- Which employee earns the highest salary?
+- How many orders were placed?
+- Which departments have the most employees?
+- Which products have the highest demand?
+- Which customers generate the most orders?
 ---
 
 ## 🎯 Learning Outcomes
