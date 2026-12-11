@@ -124,7 +124,7 @@ SQL-Analyst-Database/
 
 ## 👨‍💻 Author
 
-**Vivek Kumar**
+**Vivek **
 
 Aspiring Data Analyst
 
