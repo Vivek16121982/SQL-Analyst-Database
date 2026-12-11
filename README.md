@@ -69,14 +69,13 @@ SQL-Analyst-Database/
 ```
 
 ---
-
-## 📸 Project Screenshots
+-## 📸 Project Screenshots
 
 ### Database List
 
 ![Database List](screenshots/show_databases.png)
 
-### Tables
+### Tables in analyst_db
 
 ![Tables](screenshots/show_tables.png)
 
@@ -98,9 +97,7 @@ SQL-Analyst-Database/
 
 ### Orders Data
 
-![Orders Data](screenshots/orders_data.png)
-
----
+![Orders Data](screenshots/orders_data.png)--
 
 ## 📊 Business Analysis Examples
 
